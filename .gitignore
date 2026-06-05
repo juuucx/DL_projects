@@ -1,0 +1,45 @@
+# Python 编译缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境（如果你用了）
+venv/
+env/
+ENV/
+
+# IDE 配置（避免把个人配置上传）
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 数据集文件夹（典型名字）
+datasets/
+data/
+dataset/
+
+# 模型权重文件
+*.pth
+*.pt
+*.h5
+*.joblib
+*.pkl
+
+# 其他大文件或临时文件
+*.npy          # 如果保存了 numpy 数组
+*.npz
+*.log
+*.out
+
+# Jupyter Notebook 临时文件
+.ipynb_checkpoints/
+
+# 操作系统生成的文件
+.DS_Store
+Thumbs.db
+
+# 配置文件（如果包含个人密钥）
+.env
+config.local.pyECHO 处于打开状态。
